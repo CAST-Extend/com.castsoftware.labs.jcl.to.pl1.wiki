@@ -49,7 +49,13 @@ This extension is compatible with the following DBMS servers (hosting the Analys
 # Configuration instructions
 
 Once registered, this extension is integrated to the normal process of CAST analysis.
-However, the AdvancedJCL.xml config must be copied (snippet merged (recommended), or full file replaced).
+
+However, the AdvancedJCL.xml config must be copied. 
+This configuration is not plug-and-play.
+2 files are delivered in folder **JCL config to be copied to AIP root folder**.
+Depending on your previous configuration:
+* Merge manually : Edit your AdvancedJCL.xml, and copy content of snippet (**recommended**).
+* Replace full file. Please note the provided file comes for AIP 8.3.3 (same as 8.1, 8.2,..).
 
 
 <a name="Operation"></a>
