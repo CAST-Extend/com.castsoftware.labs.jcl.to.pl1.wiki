@@ -26,7 +26,9 @@ This extension provide sample configuration for JCL to PL1 link creation.
 
 <a name="situation"></a>
 # In what situation should you install this extension?
-When your Mainframe application contains PL/1 batch programs, and JCL jobs source code is delivered.
+When your Mainframe application contains PL/1 batch programs, and JCL jobs source code is delivered.    
+The following pattern is supported:    
+- Pattern for Specific launcher - EXEC IPC1DBMP,NAME=**PLIPGM1**,PSB=PLIPGM1, where PLIPGM1 parameter value is the PL/1 program name.
 
 
 <a name="AIPcompatibility"></a>
@@ -78,10 +80,10 @@ There the com.castsoftware.labs.jcl.to.pl1 extension will link COBOL prototypes 
 ## Checks to be performed upon analysis
 
 As for any analysis, the following checks must be performed in order to ensure correct results:       
-* Check the logs described above:
-TBC
-
-
+* Check the logs described below:
+Mainframe analyzer log : responsible to create the Cobol program prototype    
+Application Extension log : run the Update CAST KB wrapper to create the links.     
+     this log is stored in LISA folder.
 
 
 <a name="expect"></a>
