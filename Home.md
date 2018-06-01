@@ -17,7 +17,6 @@ The extension is published under GNU LGPL v3 open source license
    - [List of links between custom objects](#links)
    - [Sample graphical view in Enlighten](#graphical)
    - [List of quality rules](#rules)
-   - [List of quality rules - per technical criteria](#rulespertc)
 - [Known issues](#KnownIssues)
 - [Limitations and potential enhancements](#Limitations)
 
@@ -94,11 +93,9 @@ New links will be created.
 
 TOBE
 
-
 <a name="rules"></a>
 ## List of quality rules
 none
-
 
 
 <a name="KnownIssues"></a>
