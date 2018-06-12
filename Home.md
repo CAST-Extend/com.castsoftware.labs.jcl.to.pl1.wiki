@@ -100,7 +100,7 @@ New links will be created.
 <a name="graphical"></a>
 ## Sample graphical view in Enlighten
 
-TOBE
+![Sample view of JCL to PL/1 links](https://github.com/CAST-Extend/com.castsoftware.labs.jcl.to.pl1/blob/master/jcl2pl1link_gv.png?raw=true)
 
 <a name="rules"></a>
 ## List of quality rules
