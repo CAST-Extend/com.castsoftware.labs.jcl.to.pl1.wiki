@@ -3,6 +3,7 @@ Welcome to the com.castsoftware.labs.jcl.to.pl1 wiki!
 The extension is published under GNU LGPL v3 open source license
 
 # Table of content
+- [Release Notes](#RN)
 - [Introduction](#introduction)
 - [In what situation should you install this extension?](#situation)
 - [CAST AIP versions compatibility](#AIPcompatibility)
@@ -116,3 +117,17 @@ none
 
 - Pattern for EXEC PGM=PLIPROGNAM  is not managed
 - Pattern for PLIPROGNAM is SYSIN area  is not managed
+
+<a name="RN"></a>
+# Release Notes
+
+## Version 2.1.0 Release Notes
+* Initial version, using Update CAST KB wrapper.
+* User reported no link created
+
+## Version 2.1.1 Release Notes
+* Change in design, replaced Update CAST KB wrapper by SDK ORM APIs : application.objects().has_type(atype)
+* test successful
+
+## Version 2.1.2 Release Notes
+future version placeholder
