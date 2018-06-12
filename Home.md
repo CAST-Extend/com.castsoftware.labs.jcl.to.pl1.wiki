@@ -3,7 +3,6 @@ Welcome to the com.castsoftware.labs.jcl.to.pl1 wiki!
 The extension is published under GNU LGPL v3 open source license
 
 # Table of content
-- [Release Notes](#RN)
 - [Introduction](#introduction)
 - [In what situation should you install this extension?](#situation)
 - [CAST AIP versions compatibility](#AIPcompatibility)
@@ -20,6 +19,7 @@ The extension is published under GNU LGPL v3 open source license
    - [List of quality rules](#rules)
 - [Known issues](#KnownIssues)
 - [Limitations and potential enhancements](#Limitations)
+- [Release Notes](#RN)
 
 <a name="introduction"></a>
 # Introduction 
