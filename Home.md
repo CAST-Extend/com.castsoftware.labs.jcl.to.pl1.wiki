@@ -130,4 +130,10 @@ none
 * test successful
 
 ## Version 2.1.2 Release Notes
-future version placeholder
+* creates unknown pli procedure
+* matchlink is created between unknown pli procedure and cobol/asm programs.
+* matchlink is created between pli object and unknown cobol object for microfocus PLILINK ctl file
+* include link is created between PLI/PLC procedure to PLC procedure
+* call link is created between PLI/PLC procedure to unknwon pli procedure
+* matchlink is created between PLI/PLC table object to Database objects
+* uselink is created between parent object and PLI/PLC DB2 Table object
