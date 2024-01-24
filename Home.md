@@ -89,13 +89,26 @@ Application Extension log : run the Update CAST KB wrapper to create the links.
 
 <a name="expect"></a>
 # What results can you expect?
+
+
+## List of custom objects
+|7002000|PLIUnknownProcedure|Call Statement - Create object if object does not exists in KB. |
+
+
 New links will be created.
+
 
 <a name="links"></a>
 ## List of links between custom objects
 | link type       | Caller type     | Callee type     | Comment                                                         | 
 | ----------------|:----------------|:----------------|:----------------------------------------------------------------|
-| matchlink        | COBOL Program  |  PLIMainProcedure |  Match link (X) is used since caller and callee are the same object                                           |
+| matchlink        | COBOL Program  |  PLIMainProcedure |  Match link (X) is used since caller and callee are the same object                                           |matchlink | PLIUnknownProcedure | Cobol/Assembler Program ||
+|matchlink | CAST_COBOL_ProgramPrototype | PLIMainProcedure ||
+|includeLink| PLI/PLC procedure | PLC procedure(parent object)|EXEC SQL INCLUDE|
+|callLink| PLI/PLC procedure | PLIUnknownProcedure||
+|matchlink| PLCInclude | 'Table','View','Missing Table','Synonym'||
+|uselink|Parent object|'PLI DB2 Table' ,'PLC DB2 Table'||
+
 
 <a name="graphical"></a>
 ## Sample graphical view in Enlighten
