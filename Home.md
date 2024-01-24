@@ -92,6 +92,7 @@ Application Extension log : run the Update CAST KB wrapper to create the links.
 
 
 ## List of custom objects
+| ID       | type     | Comment                                                         | 
 |7002000|PLIUnknownProcedure|Call Statement - Create object if object does not exists in KB. |
 
 
