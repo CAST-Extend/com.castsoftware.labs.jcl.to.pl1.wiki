@@ -131,9 +131,6 @@ none
 <a name="Limitations"></a>
 # Limitations and potential enhancements
 
-- Pattern for EXEC PGM=PLIPROGNAM  is not managed
-- Pattern for PLIPROGNAM is SYSIN area  is not managed
-
 <a name="RN"></a>
 # Release Notes
 
