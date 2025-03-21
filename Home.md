@@ -150,3 +150,6 @@ none
 * call link is created between PLI/PLC procedure to unknwon pli procedure
 * matchlink is created between PLI/PLC table object to Database objects
 * uselink is created between parent object and PLI/PLC DB2 Table object
+
+## Version 2.1.3 Release Notes
+* Added Linux compatability
